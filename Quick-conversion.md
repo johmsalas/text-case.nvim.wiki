@@ -13,7 +13,7 @@ Smartly (click bait I know, should improve after solving some issues) guesses th
 
 ## How to use it?
 
-In normal mode, the keybinding is [prefix][case key]
+In normal mode, the keybinding is {[prefix](https://github.com/johmsalas/text-case.nvim/wiki/Setup#customize-prefix)}{[case key](https://github.com/johmsalas/text-case.nvim/wiki/String-Case-functions)}, ie: `gau`
 
 
 
