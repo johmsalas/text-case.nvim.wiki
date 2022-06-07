@@ -25,6 +25,6 @@ require the library and call `apply` method as shown bellow:
 
 ```lua
 local textcase = require('textcase')
-local result = textcase.api.to_dash_case.('Dash case')
+local result = textcase.api.to_dash_case.apply('Dash case')
 -- result --> dash-case
 ```
